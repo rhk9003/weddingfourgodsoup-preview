@@ -25,7 +25,7 @@ body.rv-on .still .pic::after{display:none}
 @media(max-width:420px){#rv .bar{gap:6px}#rv .bar button:not(.sw){padding-inline:13px}#rv .sw span{font-size:15px}}
 
 #rv .tip{position:fixed;left:50%;bottom:92px;translate:-50% 0;z-index:80;width:max-content;max-width:88vw;background:#191616;color:#fff;padding:12px 18px;border-radius:6px;font-weight:500}
-[data-k]{cursor:pointer}[data-k].rv-c{background:#fff!important;color:#2a1410!important;outline:2px solid #b57a00!important;font-weight:700}
+[data-who]{cursor:pointer}[data-who].rv-c{background:#fff!important;color:#2a1410!important;outline:2px solid #b57a00!important;font-weight:700}
 /* 跟網站自己的樣式隔開：面板一律單欄、按鈕不斷行 */
 #rv .pn{grid-template-columns:minmax(0,1fr)}#rv .pn>*{grid-column:1!important}#rv .q{grid-template-columns:minmax(0,1fr);width:auto;padding-inline:0;background:none}
 #rv .bar .g,#rv .bar .k{display:block;width:auto;flex:none;white-space:nowrap}#rv .bar .sw{width:auto;flex:none}#rv .sw span{white-space:nowrap}#rv .pg a{color:#191616}#rv .ch{align-items:center}#rv .ch button{flex:none;height:auto}
