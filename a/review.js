@@ -1,6 +1,6 @@
 // 整支包在函式裡：網頁上有 id=list 的元件，Safari 會把同名的變數認成那個元件（12/26 實測）
 (()=>{
-// 婚禮四神湯網站審核工具：點字修改、點圖留意見、廠商名單寫推薦的話，三頁合在一起送出。草稿存在這支手機／電腦的瀏覽器。
+// 婚禮四神湯網站審核工具：點字修改、點圖留意見、廠商名單寫推薦的話，四頁合在一起送出。草稿存在這支手機／電腦的瀏覽器。
 const C=window.RV_CONFIG,KEY='soup-review:'+C.rev,$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const blank={items:{},qs:{},all:'',who:'',go:'',seen:{},intro:0,sent:[]};
 let st;try{st=Object.assign(structuredClone(blank),JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{st=structuredClone(blank)}
@@ -13,7 +13,7 @@ const el=(t,a={},...k)=>{const e=document.createElement(t);for(const[n,v]of Obje
 const LINE='.l,.tale>span,.tate>span';
 const textOf=e=>{const c=e.cloneNode(true);$$('time',c).forEach(x=>x.remove());$$('br',c).forEach(x=>x.replaceWith('\n'));$$('.l',c).forEach(x=>x.append('\n'));if(e.matches('.tale,.tate'))[...c.children].forEach(x=>x.matches('.l')||x.append('\n'));return c.textContent.split('\n').map(s=>s.replace(/[ \t]+/g,' ').trim()).filter(Boolean).join('\n')};
 const hash=s=>{let h=5381;for(const c of s)h=(h*33^c.codePointAt(0))>>>0;return h.toString(36)};
-const SEL='h1,h2,h3,p,li,summary,legend,.f>label,.still b,.still small,th,td,a.btn,button.btn,.four b,.four span,.v b,.v small,[data-who],.jar b,.jar small,.sheet .lb,.use span',NO='#info,#list,#grid,#new,#cnt,#err,#who,.rp,.tab,.slip .f,.slip .d,#sum,.ls p,.err,.go .btn,[data-x]';
+const SEL='h1,h2,h3,p,li,summary,legend,.f>label,.still b,.still small,th,td,a.btn,button.btn,.four b,.four span,.v b,.v small,[data-who],.jar b,.jar small,.sheet .lb,.use span,.slp label>span,.when0,.lk,.try>b',NO='#info,#list,#grid,#new,#cnt,#err,#who,.rp,.tab,.slip .f,.slip .d,#sum,.ls p,.err,.go .btn,[data-x]';
 const blocks=$$(SEL.split(',').map(s=>'main '+s).join(',')).filter(e=>!e.closest(NO)&&!$(SEL,e)&&textOf(e));
 for(const e of blocks){e._o=textOf(e);e._h=e.innerHTML;e.dataset.rv=e.dataset.who?'k'+e.dataset.k:'t'+hash(e._o)}
 const pics=$$('main img');for(const i of pics)i.dataset.rvi='p'+(i.getAttribute('src')||'').split('/').pop().replace(/\.\w+$/,'');

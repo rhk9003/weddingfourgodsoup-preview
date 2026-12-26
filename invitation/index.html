@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>審核版｜電子喜帖</title><link rel="icon" href="/weddingfourgodsoup-preview/img/bowl.webp"><meta property="og:title" content="婚禮四神湯網站・審核版"><meta property="og:description" content="想結婚，看婚禮四神湯。點字就能改，看完按送出。"><meta property="og:image" content="https://rhk9003.github.io/weddingfourgodsoup-preview/img/og.jpg"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=WDXL+Lubrifont+TC&display=swap">
+<style>
+:root{--ink:#2b130a;--blue:#1e5fd3;--green:#009d46;--red:#c40016;--hot:#fe0000;--purple:#471c87;--pink:#ff639c;--gold:#e7a323;--soup:#f5ddc8;--slip:#ffe1ec}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color:var(--ink);background:#fff;font:17px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip;word-break:auto-phrase}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}img,svg{display:block}img{max-width:100%}a{color:inherit}
+h2,.pre{font-family:"WDXL Lubrifont TC","Noto Sans TC",sans-serif;font-weight:400;line-height:1.12;letter-spacing:.01em}
+h2{font-size:clamp(46px,5.6vw,80px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.in{max-width:1200px;margin:auto}.band{padding:clamp(60px,8vw,112px) max(5vw,20px)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--red);color:#fff;font-weight:900;font-size:18px;text-decoration:none;border:0;box-shadow:0 5px 0 #7d000e;transition:transform .12s,box-shadow .12s;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 #7d000e}.btn:active{transform:translateY(5px);box-shadow:0 0 0 #7d000e}
+.btn.w{background:#fff;color:var(--ink);box-shadow:0 5px 0 rgba(43,19,10,.55)}
+.draft{background:var(--ink);color:#fff;font-size:14px;line-height:1.5;padding:8px max(5vw,20px);text-align:center}
+header{position:sticky;top:0;z-index:9;background:var(--purple);color:#fff;padding:0 max(4vw,20px)}
+header .in{display:flex;align-items:center;gap:26px;min-height:64px}header img{height:44px;width:auto;margin-right:auto}
+nav{display:flex;gap:26px}nav a{display:inline-flex;align-items:center;min-height:48px;font-weight:700;text-decoration:none;white-space:nowrap}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+
+/* 首屏 */
+.hero{position:relative;height:min(780px,calc(100vh - 100px));min-height:600px;overflow:hidden;background:var(--hot)}
+.rays{position:absolute;inset:0;width:100%;height:100%}
+.hero>img{position:absolute;max-width:none}
+.h2{width:28%;left:17%;top:11.5%;clip-path:inset(0 0 13% 0)}.h3{width:28%;right:17%;top:14.5%;clip-path:inset(0 0 7% 0)}.h1{width:28%;left:-1.5%;bottom:-1%}.h4{width:27%;right:-1.5%;bottom:-2%}
+.pre{position:absolute;z-index:4;left:0;right:0;top:3.2%;text-align:center;color:#fff;font-size:clamp(70px,8.2vw,118px);line-height:1;-webkit-text-stroke:14px var(--ink);paint-order:stroke fill}
+.hero .rib{width:min(67%,960px);left:50%;top:43%;transform:translateX(-50%);z-index:3}
+.hero .bowl{width:min(40%,560px);left:50%;transform:translateX(-50%);bottom:-13%;z-index:1}
+.rain{position:absolute;z-index:2;left:50%;width:min(34%,470px);transform:translateX(-50%);top:0;bottom:24.5%;overflow:hidden;container-type:size;-webkit-mask:linear-gradient(#000 93%,transparent);mask:linear-gradient(#000 93%,transparent)}
+.rain svg{position:absolute;top:0;width:29%;aspect-ratio:1;height:auto;animation:fall 9s linear infinite}
+@keyframes fall{from{transform:translateY(-110%) rotate(var(--a))}to{transform:translateY(105cqh) rotate(var(--b))}}
+.say{background:var(--gold);padding:30px max(5vw,20px)}.say .in{display:flex;align-items:center;justify-content:space-between;gap:24px 48px}
+.say p{font-size:clamp(21px,2.2vw,30px);font-weight:900;line-height:1.5}
+
+/* 點料 */
+.cook{background:var(--blue);color:#fff;padding-top:72px;padding-bottom:80px}.stage>p{font-size:19px;font-weight:700;margin-top:18px}
+.board{display:grid;grid-template-columns:minmax(0,1.3fr) 320px minmax(0,.95fr);gap:0 32px;align-items:stretch}
+.stage{display:flex;flex-direction:column}.pot{position:relative;width:86%;margin:auto auto 0;aspect-ratio:2000/1298}
+.pot>img{width:100%}.pot .it{position:absolute;width:31%;aspect-ratio:1;transform:translate(-50%,-100%);clip-path:inset(-600% -60% 0 -60%)}
+.pot .it svg{width:100%;height:100%;transform:translateY(20%) rotate(var(--r));animation:drop .75s cubic-bezier(.3,.05,.6,1) both}
+.pot .it::after{content:"";position:absolute;left:8%;right:8%;bottom:-8%;height:17%;border-radius:50%;background:var(--soup);border-top:4px solid #fff;animation:rip .5s .6s both}
+@keyframes drop{0%{transform:translateY(-420%) rotate(calc(var(--r) - 50deg))}78%{transform:translateY(46%) rotate(var(--r))}100%{transform:translateY(20%) rotate(var(--r))}}
+@keyframes rip{from{transform:scaleX(.2);opacity:0}to{transform:none;opacity:1}}
+.slip{background:var(--slip);color:var(--red);padding:18px 18px 16px;box-shadow:0 12px 0 -4px rgba(0,0,0,.18);display:flex;flex-direction:column}
+.slip h3{font-size:22px;font-weight:900;line-height:1.3;text-align:center}.slip .d{display:flex;justify-content:space-between;font-size:14px;padding:6px 2px;font-weight:700}
+.slip ul{border-top:2px solid var(--red)}.slip li{border-bottom:1px solid var(--red)}
+.slip button.r{display:grid;grid-template-columns:38px 1fr auto 34px;align-items:center;gap:10px;width:100%;min-height:50px;padding:3px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.slip button.r:hover,.slip button.r.cur{background:#ffc9da}.slip .r svg{width:38px;height:38px}.slip .r b{font-size:19px;font-weight:900;color:var(--ink)}.slip .r small{font-size:14px}
+.box{width:28px;height:28px;border:2px solid var(--red);background:#fff;position:relative}.box svg{position:absolute;left:-1px;top:-13px;width:38px!important;height:38px!important;opacity:0}
+[aria-pressed=true] .box svg{opacity:1}[aria-pressed=true] .box path{animation:tick .3s ease-out both}@keyframes tick{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}
+.slip .f{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:10px;font-weight:900}.slip .f button{background:none;border:0;color:var(--red);font:inherit;font-size:15px;text-decoration:underline;text-underline-offset:4px;min-height:44px;cursor:pointer}
+.info{background:#fff;color:var(--ink);padding:26px 26px 22px;display:flex;flex-direction:column}
+.info .n{display:flex;align-items:center;gap:14px;margin-bottom:12px}.info .n svg{width:72px;height:72px;flex:none}.info .n b{font-size:34px;line-height:1.1;font-weight:900}
+.info h4{margin:14px 0 4px;font-size:15px;font-weight:900;color:var(--red)}
+.info ul{border:0}.info li{border-top:1px solid #e3d5ce;padding:9px 0;line-height:1.5;font-size:16px}.info li a{display:grid;grid-template-columns:56px 1fr;text-decoration:none;padding:10px 0;margin:-9px 0}.info li a:hover span{text-decoration:underline}.info li a b{color:var(--blue)}.info li small{font-size:14px;color:#6d564b;margin-left:8px}
+.info .no{font-size:16px;color:#6d564b}.info .no a{display:inline-block;padding:9px 0;color:var(--ink);font-weight:700}.info .btn{margin-top:18px;align-self:flex-start}
+
+/* 喜帖 */
+.serve{background:var(--red);color:#fff}.serve .t{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 64px;align-items:end}.serve .t p{font-size:20px;line-height:1.7}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}.door{background:#fff;color:var(--ink);height:470px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) 224px;gap:20px;padding:0 34px}.door.g{background:var(--gold)}
+.door .w{align-self:center}.door h3{font:400 clamp(38px,3.7vw,52px)/1.14 "WDXL Lubrifont TC","Noto Sans TC",sans-serif}.door p{font-size:18px;margin:16px 0 26px}
+.door figure{padding-top:40px}.door img{width:100%;border:7px solid var(--ink);border-radius:30px;background:#fff}
+@media(min-width:761px) and (max-width:1180px){.door{grid-template-columns:minmax(0,1fr) 190px;gap:16px;padding:0 22px;height:420px}.door p{font-size:16px}}
+.both{margin-top:28px;font-size:21px;font-weight:900}.both .l{display:inline}
+#soup{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--ink)}#soup[open]{display:grid;grid-template-rows:52px 1fr}#soup button{border:0;background:none;color:#fff;font-family:inherit;font-weight:700;font-size:17px;text-align:left;padding:0 20px;cursor:pointer}#soup iframe{border:0;width:100%;height:100%;display:block;background:var(--blue)}
+
+/* 打臉 */
+.slap .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:44px 64px;align-items:center}
+.slap .t p{margin-top:20px;font-size:18px}.slap .t p+p{margin-top:8px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.paper{padding:22px 22px 26px;min-height:400px;display:flex;flex-direction:column;background:var(--slip)}.ln{flex:1;background:linear-gradient(transparent 39px,rgba(43,19,10,.22) 39px) 0 0/100% 40px;display:flex;flex-direction:column;align-items:flex-start}
+.paper:nth-child(2){background-color:#fff0c9;transform:translateY(26px)}.paper h3{font-size:24px;font-weight:900;line-height:1.3;margin-bottom:8px}.paper p{line-height:40px;font-size:16px}.paper .btn{margin-top:18px;align-self:flex-start}
+.paper .g{color:#7b6257}
+
+/* 由來 */
+.from{background:var(--gold)}.from .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px 64px}.from .t p{font-size:19px;line-height:1.9}.from .t p+p{margin-top:18px}
+.four{display:grid;grid-template-columns:repeat(4,1fr)}.four li{background:var(--purple);color:#fff}.four img{width:100%}.four div{padding:16px 20px 22px}.four b{display:block;font-size:24px;font-weight:900;line-height:1.4}.four span{font-size:16px}
+/* 我要加料：四神湯攤桌上那三罐，一罐一種 */
+.btn.duo{flex-direction:column;align-items:flex-start;justify-content:center;padding:9px 26px 11px;line-height:1.4}.btn.duo small{font-size:15px;font-weight:700}.say .b{display:flex;flex-wrap:wrap;gap:18px;flex:none}
+.add{background:#00803a;color:#fff}.add>.in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;align-items:start}.add .t{padding-top:34px}
+.add .t>p{font-size:clamp(20px,2vw,26px);font-weight:900;line-height:1.55;margin-top:18px}
+.jars{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px}
+.jar{border:0;background:none;color:#fff;font-family:inherit;padding:0 0 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;text-align:center}
+.jar .s{width:100%;height:206px;display:flex;align-items:flex-end;justify-content:center;border-bottom:12px solid #7a4a22;box-shadow:0 5px 0 #57310f}.jar svg{height:176px;width:auto;overflow:visible;transform-origin:50% 70%;transition:transform .3s cubic-bezier(.3,1.5,.6,1)}
+.jar:hover svg{transform:translateY(-6px)}.jar[aria-pressed=true] svg{transform:translateY(-20px) rotate(-16deg)}
+.jar b{margin-top:18px;font-size:20px;font-weight:900;line-height:1.4;padding:2px 8px}.jar small{font-size:16px;font-weight:700;line-height:1.5;margin-top:4px}.jar[aria-pressed=true] b{background:#fff;color:var(--ink)}
+.sheet{background:#fff;color:var(--ink);padding:0 30px 30px;box-shadow:0 12px 0 -4px rgba(0,0,0,.2)}.sheet .dm{background:var(--gold);margin:0 -30px 24px;padding:10px 30px;font-size:16px;font-weight:900}
+.sheet h3{font:400 40px/1.2 "WDXL Lubrifont TC","Noto Sans TC",sans-serif;color:var(--red)}.sheet .ld{margin:8px 0 18px}.sheet label.i{display:block;margin-top:16px;font-weight:900}.sheet .lb{display:block;margin-bottom:6px}
+.sheet textarea,.sheet input[type=text]{display:block;width:100%;border:2px solid var(--ink);border-radius:0;background:#fff;color:var(--ink);font-family:inherit;font-size:17px;font-weight:400;line-height:1.6;padding:10px 12px;-webkit-appearance:none;appearance:none}.sheet textarea{height:118px;resize:vertical}.sheet input[type=text]{height:50px}.sheet ::placeholder{color:#76625a;opacity:1}
+.sheet fieldset{border:0;padding:0;margin:18px 0 0}.sheet legend{font-weight:900;padding:0;margin-bottom:8px}.use{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:10px}.use label{position:relative;cursor:pointer}.use input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.use span{display:flex;align-items:center;justify-content:center;min-height:50px;padding:6px 8px;border:2px solid var(--ink);font-weight:700;line-height:1.35;text-align:center}.use input:checked+span{background:var(--ink);color:#fff}.use input:focus-visible+span{outline:3px solid var(--gold);outline-offset:3px}
+.sheet .aft{font-size:16px;margin:16px 0 20px}.sheet .to{font-size:16px;margin-top:12px}.sheet .to a{display:inline-block;padding:9px 0;font-weight:900}.sheet .err{font-weight:900;color:var(--red);margin-top:14px}.sheet .err:empty{display:none}
+
+/* 聽 */
+.hear{background:var(--purple);color:#fff}.hear .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:30px 64px;align-items:start}.fi{font-size:19px;font-weight:700;margin-top:18px}.hear .b{display:flex;flex-wrap:wrap;gap:16px;margin-top:28px}
+.hear li{border-top:1px solid rgba(255,255,255,.4)}.hear li:last-child{border-bottom:1px solid rgba(255,255,255,.4)}.hear li a{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:14px;padding:16px 0;text-decoration:none;font-weight:700;line-height:1.5}.hear li a:hover span{text-decoration:underline;text-underline-offset:5px}.hear li b{font-size:38px;line-height:1;font-weight:900;color:var(--gold)}
+footer{background:var(--ink);color:#fff;padding:30px max(5vw,20px)}footer .in{display:flex;align-items:center;gap:26px;flex-wrap:wrap}footer img{height:50px;margin-right:auto}footer a{min-height:44px;display:inline-flex;align-items:center}
+.l{display:block}.mb{display:none}
+
+@media(max-width:1080px){.pot{width:78%}.board{grid-template-columns:minmax(0,1fr) 330px}.info{grid-column:1/-1;margin-top:34px}}
+@media(max-width:760px){
+ html{scroll-padding-top:104px}
+ header .in{flex-wrap:wrap;gap:0;padding:6px 0 0}header img{height:38px}nav{width:100%;justify-content:space-between;gap:8px;font-size:16px}
+ .hero{height:auto;aspect-ratio:390/600;min-height:0}
+ .h2{width:53%;left:0;top:14%;clip-path:none}.h3{width:50%;right:-1%;top:17%;clip-path:none}.h1{width:47%;left:-4%;bottom:-1%}.h4{width:45%;right:-5%;bottom:-1%}
+ .pre{top:3.5%;font-size:19vw;-webkit-text-stroke-width:11px}.hero .rib{width:104%;top:42%}.hero .bowl{width:58%;bottom:-3%}.rain{width:50%;bottom:16.5%}.rain svg{width:34%}
+ .say .in{flex-direction:column;align-items:flex-start}
+ .mb{display:inline}.board{display:block}.pot{width:76vw;margin:96px auto 0}.slip{margin-top:16px;padding:12px 12px 6px}.slip .d{display:none}.slip h3{font-size:19px;margin-bottom:8px}
+ .slip ul{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--red)}.slip li{border-right:1px solid var(--red)}
+ .slip button.r{display:flex;flex-direction:column;gap:2px;justify-content:center;min-height:92px;padding:6px 0;position:relative;text-align:center}.slip .r svg{width:46px;height:46px}.slip .r b{font-size:16px;line-height:1.3}.slip .r small{display:none}
+ .slip .box{position:absolute;right:6px;top:8px;width:20px;height:20px}.slip .box svg{width:28px!important;height:28px!important;top:-9px}
+ .info{margin:14px 0 0;padding:20px 18px}
+ .serve .t,.slap .in,.from .in,.hear .in{grid-template-columns:minmax(0,1fr)}
+ .doors{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:32px}.door{height:auto;grid-template-columns:minmax(0,1fr);padding:30px 24px 0;gap:0}.door h3 br{display:none}.door figure{padding:28px 0 0;width:236px;height:330px;margin:auto;overflow:hidden}.both .l{display:block}
+ .pair{gap:12px}.paper{padding:16px 14px 20px;min-height:360px}.paper .btn{padding:0 16px;font-size:16px}
+ .add>.in{grid-template-columns:minmax(0,1fr);gap:34px}.add .t{padding:0}.jars{margin-top:30px}.jar .s{height:150px;border-bottom-width:9px}.jar svg{height:126px}.jar b{font-size:17px;padding:2px 5px;margin-top:15px}.jar small{display:none}.sheet{padding:0 20px 26px}.sheet .dm{margin:0 -20px 20px;padding:10px 20px}.say .b{flex-direction:column;align-items:flex-start}
+ .four{grid-template-columns:1fr 1fr}.four div{padding:12px 14px 16px}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important}html{scroll-behavior:auto}.rain svg{animation:none;transform:translateY(var(--s)) rotate(var(--a))}}
+
+/* ==== 電子喜帖銷售頁 ==== */
+header a[aria-label]{margin-right:auto;display:flex;align-items:center;min-height:48px}nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.lk{display:inline-flex;align-items:center;min-height:44px;font-weight:900;text-underline-offset:6px;text-decoration-thickness:2px}
+.ph0{width:100%;border:7px solid var(--ink);border-radius:30px;background:#fff;display:block}
+/* 第一屏：宴會廳平面圖，按名字看坐哪一桌 */
+.eh{background:var(--gold);overflow:hidden}.eh>.in{display:grid;grid-template-columns:minmax(0,500px) minmax(0,1fr);gap:0 36px;align-items:center;min-height:min(790px,calc(100vh - 100px));padding:44px 0 50px;max-width:1240px}
+.eh{padding:0 max(5vw,20px)}.kind{display:inline-block;background:var(--red);color:#fff;font-size:20px;font-weight:900;line-height:1.3;padding:8px 14px}
+.eh h1{font:400 clamp(44px,5vw,68px)/1.14 "WDXL Lubrifont TC","Noto Sans TC",sans-serif;margin:22px 0 20px}.eh .p{font-size:19px;font-weight:700;line-height:1.7}.eh .b{display:flex;flex-wrap:wrap;gap:16px;margin-top:28px}.eh .no{margin-top:20px;font-weight:700}
+.hall{position:relative;height:690px;max-width:704px}.hall svg{position:absolute;right:0;top:0;width:436px;height:600px;overflow:visible}
+.tb{transition:transform .35s cubic-bezier(.3,1.6,.5,1);transform-box:fill-box;transform-origin:center}.tb text{font-family:"WDXL Lubrifont TC","Noto Sans TC",sans-serif;font-size:50px;fill:#fff;text-anchor:middle}.tb.on{transform:scale(1.32)}.tb.on circle{stroke:#fff;stroke-width:9}.tb circle{transition:fill .3s}.hall.go .tb:not(.on) circle{fill:#b9770c}
+.way{fill:none;stroke:var(--ink);stroke-width:9;stroke-linecap:round;stroke-dasharray:.1 19}.wm{fill:none;stroke:#fff;stroke-width:16;stroke-dasharray:1;stroke-dashoffset:1}.go .wm{animation:walk 1s .1s ease-out forwards}@keyframes walk{to{stroke-dashoffset:0}}
+.hph{position:absolute;left:0;top:34px;width:246px;height:532px;border:8px solid var(--ink);border-radius:34px;overflow:hidden;background:#fff;box-shadow:0 14px 0 -2px rgba(43,19,10,.25)}.hph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .25s}.hph img.on{opacity:1}.hph img:not(.on){pointer-events:none}
+.try{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;z-index:2}.try b{flex:none;font-weight:900}
+.nm{border:3px solid var(--ink);background:#fff;color:var(--ink);font-family:inherit;font-weight:900;font-size:19px;line-height:1.25;min-height:58px;padding:6px 16px;cursor:pointer;text-align:left}.nm small{display:block;font-size:14px;font-weight:700}.nm:hover{background:#fff3d6}.nm[aria-pressed=true]{background:var(--ink);color:#fff}
+/* 三個時間點：一條帶子穿過三支手機 */
+.three{overflow:hidden;position:relative}.three h2 br{display:none}.mo{display:grid;grid-template-columns:repeat(3,1fr);gap:0 56px;position:relative}.mw{position:relative;margin-top:54px}
+.band0{position:absolute;left:-60vw;right:-60vw;top:206px;height:92px;background:var(--gold);transform:rotate(-2.4deg);display:flex;align-items:center;justify-content:center;gap:0;white-space:nowrap;font:400 36px/1 "WDXL Lubrifont TC","Noto Sans TC",sans-serif}.band0 span{width:calc((min(1200px,90vw) + 56px)/3);text-align:center;flex:none}
+.mo li{position:relative;display:flex;flex-direction:column}.mo figure{width:min(100%,250px);margin:0 auto;position:relative}.mo .x{padding:26px 0 0;margin:0 auto;width:min(100%,320px)}
+.when0{display:inline-block;color:#fff;font-weight:900;font-size:18px;line-height:1.3;padding:5px 12px}.mo h3{font:400 38px/1.2 "WDXL Lubrifont TC","Noto Sans TC",sans-serif;margin:12px 0 10px}.mo .x p{font-size:17px}
+/* 座位 */
+.seat{background:#00803a;color:#fff}.seat>.in{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:36px 60px;align-items:center}.seat .t p{font-size:19px;margin-top:20px;line-height:1.75}.seat .t .btn{margin-top:28px}
+.bd{position:relative;aspect-ratio:660/600;touch-action:pan-y}.rt{position:absolute;width:35%;aspect-ratio:1;border-radius:50%;background:#fff;color:var(--ink);transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;transition:opacity .4s,box-shadow .2s;opacity:.28}.bd.ok .rt{opacity:1}.rt.hot{box-shadow:0 0 0 9px var(--gold)}
+.rt b{font:400 clamp(40px,5vw,66px)/1 "WDXL Lubrifont TC","Noto Sans TC",sans-serif}.rt small{font-size:15px;font-weight:700;margin-top:4px}
+.gc{position:absolute;left:0;top:0;border:0;background:none;padding:6px 0;min-height:46px;cursor:default;font-family:inherit;transform:translate(-50%,-50%) rotate(var(--r,0deg));transition:left .7s cubic-bezier(.3,1.2,.5,1),top .7s cubic-bezier(.3,1.2,.5,1),transform .7s}.gc span{display:block;font-weight:900;font-size:17px;line-height:34px;padding:0 9px;color:#fff;box-shadow:0 3px 0 rgba(0,0,0,.28);white-space:nowrap}
+.bd.ok .gc{cursor:grab;touch-action:none}.gc.dr{transition:none;z-index:9;cursor:grabbing}.gc.ap span::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--hot);border:2px solid #fff;margin-left:6px;vertical-align:2px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:22px;font-weight:700;font-size:16px}.lg li{display:flex;align-items:center;gap:8px}.lg i{width:20px;height:20px;box-shadow:0 0 0 2px #fff}.msg{min-height:58px;font-weight:900;font-size:18px;margin-top:10px}
+/* 留婚期 */
+.date0{background:var(--purple);color:#fff}.date0>.in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:40px 72px;align-items:center}.date0 .t p{font-size:21px;font-weight:700;margin-top:20px}
+.slp{background:var(--slip);color:var(--ink);padding:0 28px 28px;box-shadow:0 12px 0 -4px rgba(0,0,0,.25)}.slp .dm{background:var(--gold);margin:0 -28px;padding:10px 28px;font-weight:900;font-size:16px}.slp h3{color:var(--red);font-size:24px;font-weight:900;text-align:center;padding:18px 0 12px;border-bottom:2px solid var(--red)}
+.slp label{display:grid;grid-template-columns:118px 1fr;align-items:center;border-bottom:1px solid var(--red);font-weight:900}.slp input{border:0;background:none;font-family:inherit;font-size:17px;color:var(--ink);height:58px;width:100%;padding:0 4px;border-radius:0;-webkit-appearance:none;appearance:none}.slp input::placeholder{color:#7a5548;opacity:1}.slp input:focus{outline:none;background:#fff}.slp label:focus-within{box-shadow:inset 0 -3px 0 var(--red)}
+.slp .btn{margin-top:22px}.slp .sm{margin-top:18px;font-size:16px}.slp .er{color:var(--red);font-weight:900;margin-top:14px}.slp .er:empty{display:none}.slp .yes{padding:34px 0 10px;font-size:21px;font-weight:900}.slp .yes small{display:block;font-size:16px;font-weight:700;margin-top:12px;color:var(--red)}
+/* 常被問 */
+.faq>.in{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:28px 64px;align-items:start}.faq details{border-bottom:2px solid var(--ink)}.faq details:first-child{border-top:2px solid var(--ink)}.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:66px;font-size:20px;font-weight:900;cursor:pointer;line-height:1.4;padding:8px 0}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"";width:15px;height:15px;border:solid var(--red);border-width:0 4px 4px 0;transform:rotate(45deg) translate(-4px,-4px);flex:none;margin-right:6px;transition:transform .2s}.faq [open] summary::after{transform:rotate(-135deg) translate(-4px,-4px)}.faq details p{padding:0 0 22px;font-size:18px}
+@media(max-width:1180px){.eh>.in{grid-template-columns:minmax(0,46%) minmax(0,1fr);gap:0 24px}.hall svg{width:282px;height:388px;top:26px}.hall{height:560px}.hph{width:178px;height:385px;top:26px;border-width:6px;border-radius:26px}.eh h1{font-size:clamp(40px,4.5vw,52px)}.mo{gap:0 28px}.band0 span{width:calc((90vw + 28px)/3)}.band0{font-size:26px}.mo figure{width:min(100%,210px)}.nm{padding:6px 11px;font-size:17px}.try b{width:100%}}
+@media(max-width:760px){
+ .eh>.in{display:flex;flex-direction:column;align-items:stretch;padding:24px 0 40px;min-height:0;gap:0}.eh .a{display:contents}.kind{align-self:flex-start;font-size:17px;padding:6px 12px}.eh h1{font-size:12.4vw;margin:14px 0 0}.eh h1 .l2{display:block}.eh .p{order:3;margin-top:26px;font-size:min(18px,4.6vw)}.eh .b{order:4}.eh .no{order:5}
+ .hall{order:2;height:416px;margin-top:20px;max-width:none}.hall svg{width:calc(100% - 148px);height:300px;top:0}.hph{width:138px;height:298px;top:0;border-width:5px;border-radius:22px;box-shadow:0 8px 0 -2px rgba(43,19,10,.25)}.try{bottom:0;gap:6px 8px;display:grid;grid-template-columns:repeat(3,1fr)}.try b{grid-column:1/-1}.nm{padding:6px 8px;text-align:center}.nm small{font-size:13px}
+ .three h2 br{display:inline}.mo{grid-template-columns:minmax(0,1fr);gap:52px}.mw{margin-top:36px}.band0{display:none}.mo li{display:grid;grid-template-columns:minmax(0,1fr)}.mo .x{order:-1;width:100%;padding:0 0 22px}.mo figure{width:236px;height:360px;overflow:hidden}.mo li::before{content:"";position:absolute;left:-20px;right:-20px;bottom:0;height:150px;background:var(--gold)}
+ .seat>.in,.date0>.in,.faq>.in{grid-template-columns:minmax(0,1fr)}.seat .t p{font-size:min(19px,4.8vw)}.date0 .t p{font-size:min(20px,5.4vw)}.faq details p{font-size:17px}.bd{aspect-ratio:350/390;margin:0 -8px}.rt{width:38%}.rt b{font-size:40px}.rt small{font-size:14px}.gc span{font-size:15px;line-height:30px;padding:0 6px}.gc.ap span::after{width:8px;height:8px;margin-left:4px}
+ footer .in>img{margin-right:40%}
+ .slp{padding:0 18px 24px}.slp .dm{margin:0 -18px;padding:10px 18px}.slp label{grid-template-columns:104px 1fr}
+}
+@media(prefers-reduced-motion:reduce){.gc,.tb,.hph img{transition:none}}
+</style><link rel="stylesheet" href="/weddingfourgodsoup-preview/a/review.css?v=7d8d0ce7"></head><body>
+<p class="draft">審核版。留婚期的表單還不會收件。</p>
+<header><div class="in"><a href="/weddingfourgodsoup-preview/" aria-label="回首頁"><img src="/weddingfourgodsoup-preview/img/logo.webp" alt="婚禮四神湯"></a><nav aria-label="主選單"><a href="/weddingfourgodsoup-preview/vendors/">推薦廠商</a><a href="/weddingfourgodsoup-preview/#hear">聽節目</a><a href="/weddingfourgodsoup-preview/invitation/" aria-current=page>電子喜帖</a><a href="/weddingfourgodsoup-preview/#from">四位主持人</a></nav></div></header>
+<main id="main">
+<section class="eh"><div class="in"><div class="a"><p class="kind">婚禮四神湯　電子喜帖</p><h1><span class="l">誰會來、<span class="l2">坐哪一桌，</span></span><span class="l">一個連結就知道</span></h1>
+<p class="p"><span class="l">婚禮前，它是喜帖，賓客按一下就能回覆。</span><span class="l">婚禮當天，打開同一個連結，</span><span class="l">輸入名字就找到座位。</span></p>
+<div class="b"><a class="btn" href="#date">留下婚期，開放時通知我</a><a class="btn w" href="https://drafts.dj-ads-preview.pages.dev/wedding-invitation/demo/" target="_blank" rel="noopener">看賓客的畫面</a></div><p class="no">還在準備，還沒開始賣。</p></div>
+<div class="hall" id="hall"><svg viewBox="0 0 640 880" role="img" aria-label="宴會廳的桌位圖" id="map"></svg>
+<div class="hph" aria-live="polite"><img src="/weddingfourgodsoup-preview/img/s-cover.webp" class="on" data-s="cover" alt="喜帖封面：兩人的名字和日期"><img src="/weddingfourgodsoup-preview/img/s-t2.webp" data-s="t2" alt="林國棟，第 2 桌"><img src="/weddingfourgodsoup-preview/img/s-t8.webp" data-s="t8" alt="黃柏翰，第 8 桌"><img src="/weddingfourgodsoup-preview/img/s-ask.webp" data-s="ask" alt="你是要找鄭宇軒嗎"><img src="/weddingfourgodsoup-preview/img/s-t12.webp" data-s="t12" alt="鄭宇軒，第 12 桌"></div>
+<div class="try"><b>按一個名字，看他坐哪一桌</b><button type="button" class="nm" data-t="2" aria-pressed="false">林國棟<small>打全名</small></button><button type="button" class="nm" data-t="8" aria-pressed="false">小黑<small>只打綽號</small></button><button type="button" class="nm" data-t="12" aria-pressed="false">鄭羽軒<small>打錯一個字</small></button></div></div></div></section>
+
+<section class="band three"><div class="in"><h2>從頭到尾，<br>同一個連結</h2>
+<div class="mw"><p class="band0" aria-hidden="true" data-x><span>同一個連結</span><span>同一個連結</span><span>同一個連結</span><span>同一個連結</span></p><ul class="mo">
+<li><figure><img class="ph0" src="/weddingfourgodsoup-preview/img/s-rsvp.webp" alt="賓客在喜帖上回覆：會到、幾位、吃素、兒童椅"></figure><div class="x"><span class="when0" style="background:var(--blue)">婚禮前</span><h3>回你會不會來</h3><p><span class="l">幾位、吃不吃素、要不要兒童椅，</span><span class="l">一次填完。</span><span class="l">誰還沒回，你們看得到。</span><span class="l">長輩打電話說會來，</span><span class="l">幫他按一下就好。</span></p><a class="lk" href="https://drafts.dj-ads-preview.pages.dev/wedding-invitation/demo/#before-rsvp" target="_blank" rel="noopener">回覆看看</a></div></li>
+<li><figure><img class="ph0" src="/weddingfourgodsoup-preview/img/s-desk.webp" alt="接待桌的手機：林國棟，第 2 桌，來了幾位、報到"></figure><div class="x"><span class="when0" style="background:var(--red)">當天</span><h3>自己找到座位</h3><p><span class="l">輸入名字，</span><span class="l">就看到坐哪一桌、怎麼走。</span><span class="l">只打綽號、打錯一個字，</span><span class="l">也找得到。</span><span class="l">接待桌拿一支手機，掃一下就報到。</span></p><a class="lk" href="https://drafts.dj-ads-preview.pages.dev/wedding-invitation/demo/#day" target="_blank" rel="noopener">找一次座位</a></div></li>
+<li><figure><img class="ph0" src="/weddingfourgodsoup-preview/img/s-after.webp" alt="婚禮後的封面：謝謝你來"></figure><div class="x"><span class="when0" style="background:var(--purple)">婚禮後</span><h3>換成一句謝謝</h3><p><span class="l">封面換成「謝謝你來」。</span><span class="l">原本的喜帖留在下面。</span></p><a class="lk" href="https://drafts.dj-ads-preview.pages.dev/wedding-invitation/demo/#after" target="_blank" rel="noopener">看婚禮後的樣子</a></div></li></ul></div></div></section>
+
+<section class="band seat" id="seat"><div class="in"><div class="t"><h2>座位先幫<br>你們排一版</h2><p><span class="l">賓客回覆的時候，會先選他是你們的誰。</span><span class="l">選項你們自己訂。</span></p><p><span class="l">按一下，認識的坐一起，一家人不拆開。</span><span class="l">不滿意，把名字拖到別桌。</span></p><p><span class="l">有人不想坐同一桌，先標起來，</span><span class="l">排的時候會避開。</span><span class="l">這個標記只有你們看得到。</span></p><button type="button" class="btn" id="arr">按一下，先排一版</button></div>
+<div><div class="bd" id="bd" data-x role="group" aria-label="排座位示範"></div><ul class="lg" id="lg" data-x></ul><p class="msg" id="msg" data-x role="status"></p></div></div></section>
+
+<section class="band serve"><div class="in"><h2>正式的，<br>或一碗四神湯</h2>
+<div class="doors"><article class="door"><div class="w"><h3>正式款</h3><p><span class="l">放你們自己的婚紗照，</span><span class="l">傳給長輩、主管都合適。</span></p><a class="btn" href="https://drafts.dj-ads-preview.pages.dev/wedding-invitation/demo/" target="_blank" rel="noopener">看正式款</a></div><figure><img src="/weddingfourgodsoup-preview/img/phone-formal.webp" alt="正式款：婚紗照、兩人名字和日期"></figure></article>
+<article class="door g"><div class="w"><h3>四神湯款</h3><p><span class="l">挑四樣代表你們的料，</span><span class="l">傳給朋友。</span></p><a class="btn" href="/weddingfourgodsoup-preview/invite/">開始挑料</a></div><figure><img src="/weddingfourgodsoup-preview/img/phone-soup.webp" alt="四神湯款：四樣料在碗裡，緞帶上是兩人名字"></figure></article></div>
+<p class="both"><span class="l">兩款可以一起用，</span><span class="l">回覆進同一份名單。</span></p></div></section>
+
+<section class="band date0" id="date"><div class="in"><div class="t"><h2>先留婚期</h2><p><span class="l">電子喜帖還在做。</span><span class="l">留下婚期，開放的時候先通知你。</span></p></div>
+<form class="slp" id="df" novalidate autocomplete="off"><p class="dm" data-x>示範表單，還不會真的送出。</p><div id="fm"><h3>婚期登記單</h3><label><span>怎麼稱呼你</span><input type="text" name="n" required></label><label><span>婚期</span><input type="text" name="d" placeholder="還沒定也可以"></label><label><span>大概幾桌</span><input type="text" name="t" inputmode="numeric"></label><label><span>手機</span><input type="tel" name="p" required></label>
+<p class="sm"><span class="l">不用付錢，也不是下訂。</span><span class="l">資料只用來通知你這件事。</span></p><p class="er" id="er" data-x role="alert"></p><button class="btn" type="submit">留下婚期</button></div></form></div></section>
+
+<section class="band faq"><div class="in"><h2>常被問的</h2><div>
+<details open><summary>費用怎麼算？</summary><p>還沒定，開放的時候一起公布。</p></details>
+<details><summary>賓客要下載 App 嗎？</summary><p>不用。點開連結就是喜帖。</p></details>
+<details><summary>一定要用 LINE 嗎？</summary><p>不用。連結用什麼傳都可以。</p></details>
+<details><summary>賓客名單，別人看得到嗎？</summary><p><span class="l">整份名單只有你們看得到。</span><span class="l">賓客一次只查得到一筆。</span></p></details>
+<details><summary>紅包和喜餅也能記嗎？</summary><p><span class="l">可以，接待桌收到時順手記。</span><span class="l">要不要記金額、分不分男方女方，</span><span class="l">你們自己選。</span><span class="l">不收禮金，整個關掉就好。</span></p></details>
+<details><summary>什麼時候開始準備？</summary><p><span class="l">婚禮前 8 週開始，前 6 週發喜帖。</span><span class="l">座位在婚禮前一週排定就好。</span></p></details></div></div></section>
+</main>
+<footer><div class="in"><img src="/weddingfourgodsoup-preview/img/logo.webp" alt="婚禮四神湯"><a href="https://www.instagram.com/weddingfourgodsoup/">Instagram</a><a href="https://podcasts.apple.com/tw/podcast/id1769993448">Apple Podcasts</a><a href="https://open.spotify.com/show/4jZBTKYIqab98HCIUnsLF6">Spotify</a></div></footer>
+<script>
+(()=>{const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// ---- 第一屏：桌位排法跟示範裡那場一樣（沒有 4 桌、14 桌）
+const C=['#1e5fd3','#c40016','#009d46','#471c87','#ff639c'],X=[60,190,450,580],R=[[1,2,3,5],[6,7,8,9],[10,11,12,13],[15,16,17,18]],T={};R.forEach((r,j)=>r.forEach((n,i)=>T[n]=[X[i],285+j*140,i<2?1:-1]));
+let h='<rect x="130" y="0" width="380" height="62" fill="#2b130a"/><text x="320" y="44" fill="#fff" font-size="34" text-anchor="middle" font-family="WDXL Lubrifont TC,Noto Sans TC">舞台</text><g class="tb"><circle cx="320" cy="140" r="56" fill="#fe0000"/><text x="320" y="154" style="font-size:38px">主桌</text></g><defs><mask id="wk" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="900"><path id="wm" class="wm" pathLength="1"/></mask></defs><path id="wp" class="way" mask="url(#wk)"/>';
+Object.entries(T).forEach(([n,[x,y]],i)=>h+=`<g class="tb" data-n="${n}"><circle cx="${x}" cy="${y}" r="52" fill="${C[(i*2+Math.floor(i/4))%5]}"/><text x="${x}" y="${y+18}">${n}</text></g>`);
+$('map').innerHTML=h+'<text x="320" y="868" fill="#2b130a" font-size="32" text-anchor="middle" font-family="WDXL Lubrifont TC,Noto Sans TC">門口</text>';
+const nm=[...document.querySelectorAll('.nm')],scr=k=>document.querySelectorAll('.hph img').forEach(i=>i.classList.toggle('on',i.dataset.s===k));let tm=[],used=false;
+const seat=n=>{tm.forEach(clearTimeout);tm=[];const H=$('hall'),[x,y,s]=T[n],show=()=>{const d=`M320 826V${y+0}H${x+s*84}`;$('wp').setAttribute('d',d);$('wm').setAttribute('d',d);document.querySelectorAll('.tb').forEach(t=>t.classList.toggle('on',t.dataset.n==n));const on=document.querySelector('.tb.on');on.parentNode.append(on);H.classList.remove('go');void H.offsetWidth;H.classList.add('go');scr('t'+n)};
+ nm.forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==n));if(n==12){scr('ask');H.classList.remove('go');document.querySelectorAll('.tb').forEach(t=>t.classList.remove('on'));tm.push(setTimeout(show,calm?0:1500))}else show()};
+nm.forEach(b=>b.addEventListener('click',()=>{used=true;seat(+b.dataset.t)}));if(!calm)setTimeout(()=>used||seat(8),2400);
+// ---- 排座位：先是一堆名字，按一下照關係排好；排好後可以拖到別桌
+const G=[['大學同學','#1e5fd3'],['公司同事','#a85f00'],['爸媽的朋友','#c2246a'],['表哥一家','#471c87']],P=[['小玲',0,0],['阿凱',0,0,1],['大頭',0,0],['佩佩',0,0],['小雯',0,1,1],['志明',1,1],['雅婷',1,1],['主任',1,1],['王叔叔',2,2],['陳阿姨',2,2],['林伯伯',2,2],['表哥',3,2],['表嫂',3,2],['小寶',3,2]].map((p,i)=>({n:p[0],g:p[1],to:p[2],ap:p[3],t:null,i}));
+const bd=$('bd'),TN=[6,7,8],pos=()=>innerWidth<761?[[26,22],[74,22],[50,74]]:[[22,26],[78,26],[50,74]],big=()=>innerWidth<761?.98:.94;
+$('lg').innerHTML=G.map(g=>`<li><i style="background:${g[1]}"></i>${g[0]}</li>`).join('')+'<li><i style="background:var(--hot);border-radius:50%;width:14px;height:14px"></i>要分開坐</li>';
+bd.innerHTML=TN.map((n,i)=>`<div class="rt" data-r="${i}"><b>${n}</b><small></small></div>`).join('');P.forEach(p=>{const b=document.createElement('button');b.type='button';b.className='gc'+(p.ap?' ap':'');b.innerHTML=`<span style="background:${G[p.g][1]}">${p.n}</span>`;p.el=b;bd.append(b)});
+// 沒排之前的那一堆：固定的亂法，每次一樣
+const PILE=[[30,38],[52,30],[70,42],[40,55],[60,58],[24,52],[78,56],[46,43],[33,68],[56,71],[72,69],[20,64],[44,78],[62,46]],TILT=[-9,6,12,-5,8,-14,10,-3,7,-8,5,-11,9,-6];let ok=false;
+const lay=()=>{const q=pos(),W=bd.clientWidth,H=bd.clientHeight;bd.classList.toggle('ok',ok);[...bd.querySelectorAll('.rt')].forEach((e,i)=>{e.style.left=q[i][0]+'%';e.style.top=q[i][1]+'%';const L=P.filter(p=>p.t===i);e.lastChild.textContent=ok?L.length+' 位':'';const r=e.offsetWidth/2*big();L.forEach((p,k)=>{const n=L.length,a=(n%2?[Math.PI,0,-Math.PI/2][i]:-Math.PI/2+(n%4?0:Math.PI/n))+k*2*Math.PI/n;p.el.style.left=q[i][0]*W/100+Math.cos(a)*r+'px';p.el.style.top=q[i][1]*H/100+Math.sin(a)*r+'px';p.el.style.setProperty('--r','0deg')})});if(!ok)P.forEach((p,i)=>{p.el.style.left=PILE[i][0]*W/100+'px';p.el.style.top=PILE[i][1]*H/100+'px';p.el.style.setProperty('--r',TILT[i]+'deg')})};
+const say=()=>{const a=P.filter(p=>p.ap);$('msg').innerHTML=(!ok?[]:a[0].t===a[1].t?['阿凱和小雯標了要分開坐，','現在同一桌。']:['阿凱和小雯分在兩桌。','拖一個名字到別桌看看。']).map(x=>`<span class="l">${x}</span>`).join('')};
+$('arr').addEventListener('click',()=>{ok=!ok;P.forEach((p,i)=>{p.t=ok?p.to:null;p.el.style.transitionDelay=calm?'':i*45+'ms'});setTimeout(()=>P.forEach(p=>p.el.style.transitionDelay=''),1500);lay();say();$('arr').textContent=ok?'打散，再排一次':'按一下，先排一版'});
+const near=(x,y)=>{const q=pos(),W=bd.clientWidth,H=bd.clientHeight;return q.map((c,i)=>[Math.hypot(c[0]*W/100-x,c[1]*H/100-y),i]).sort((a,b)=>a[0]-b[0])[0][1]},hot=i=>bd.querySelectorAll('.rt').forEach((e,k)=>e.classList.toggle('hot',k===i));
+P.forEach(p=>{const e=p.el;let d=null;e.addEventListener('pointerdown',v=>{if(!ok)return;d=[v.clientX,v.clientY];e.setPointerCapture(v.pointerId);e.classList.add('dr')});e.addEventListener('pointermove',v=>{if(!d)return;const r=bd.getBoundingClientRect(),x=v.clientX-r.left,y=v.clientY-r.top;e.style.left=x+'px';e.style.top=y+'px';hot(near(x,y))});const up=v=>{if(!d)return;const r=bd.getBoundingClientRect(),mv=Math.hypot(v.clientX-d[0],v.clientY-d[1])>6;d=null;e.classList.remove('dr');hot(-1);if(mv&&v.type==='pointerup')p.t=near(v.clientX-r.left,v.clientY-r.top);lay();say()};e.addEventListener('pointerup',up);e.addEventListener('pointercancel',up);
+ e.addEventListener('keydown',v=>{if(ok&&(v.key==='Enter'||v.key===' ')){v.preventDefault();p.t=(p.t+1)%3;lay();say()}})});
+lay();new ResizeObserver(lay).observe(bd);
+// ---- 留婚期：示範，不會送出
+$('df').addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=[!f.n.value.trim()&&'怎麼稱呼你',f.p.value.replace(/\D/g,'').length<8&&'手機'].filter(Boolean);if(m.length){$('er').textContent='還差：'+m.join('、');return}$('fm').innerHTML='<p class="yes" role="status"><span class="l">收到了。</span><span class="l">開放的時候，我們會通知你。</span><small>這是示範，沒有真的送出。</small></p>'});
+})();
+</script><script>window.RV_CONFIG={"base": "/weddingfourgodsoup-preview", "rev": "soup-site-2026-12-26", "prev": "", "api": "https://script.google.com/macros/s/AKfycbxchDtFHqBzwgGCLqRy-WDqTtSzZ0eMkL-MEQhB0uoLN_bGW98mozGpPnA0Npl34mt_/exec", "pages": [["/", "首頁"], ["/vendors/", "廠商名單"], ["/invite/", "四神湯款喜帖", 1], ["/invitation/", "電子喜帖"]], "qs": [{"q": "整體的感覺和方向，對嗎？", "o": ["對", "想調整"], "at": "/#main", "ask": {"想調整": "哪裡想調整？"}}, {"q": "推薦廠商時，每家都具名寫一句為什麼，可以嗎？", "o": ["可以", "想再討論"], "at": "/vendors/#main", "ask": {"想再討論": "在意的是什麼？（可以不填）"}, "free": ["想再討論"]}, {"q": "廠商名單對嗎？有沒有要加的、要拿掉的？", "o": ["都對", "要調整"], "at": "/vendors/#main", "ask": {"要調整": "哪幾家要加、哪幾家要拿掉？"}}, {"q": "客人的留言，還有「我要加料」的投稿，由誰先看過？", "o": ["四位一起看", "固定一位看", "想再討論"], "at": "/#slap", "ask": {"固定一位看": "哪一位？留言和加料可以不同人", "想再討論": "在意的是什麼？（可以不填）"}, "free": ["想再討論"]}, {"q": "婚禮四神湯有自己的 LINE 官方帳號嗎？", "o": ["有", "還沒有", "不確定"], "ask": {"有": "帳號的 ID 或連結"}}, {"q": "「正式款」喜帖裡的婚禮照，可以公開用嗎？", "o": ["可以", "要換一張", "這題我不確定"], "at": "/#invite", "ask": {"要換一張": "想換成哪一張？（可以不填）"}, "free": ["要換一張"]}, {"q": "電子喜帖那一頁，新人留下婚期之後，由誰聯絡他們？", "o": ["固定一位", "四位輪流", "想再討論"], "at": "/invitation/#date", "ask": {"固定一位": "哪一位？", "想再討論": "在意的是什麼？（可以不填）"}, "free": ["想再討論"]}]}</script><script src="/weddingfourgodsoup-preview/a/review.js?v=e1ee7660" defer></script></body></html>
